@@ -1,0 +1,55 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    height: 100vh;
+    background: linear-gradient(#384B70,#507687,#FCFAEE);
+}
+
+#itemform {
+    margin: 30px;
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+#iteminput {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid grey;
+}
+
+#iteminput:focus {
+    border: 1px solid blue;
+}
+
+input[type="submit"] {
+    color: white;
+    background-color: navy;
+}
+
+input[type="submit"]:hover {
+    background-color: skyblue;
+}
+
+#errorMessage {
+    color: red;
+    font-size: small;
+}
+
+#daftar {
+    list-style: none;
+}
+
+#daftar li {
+    margin-bottom: 8px;
+    color: #384B70;
+}
+.invalid {
+    border: 1px solid red;
+}
+
+.valid {
+    border: 1px solid green;
+}
